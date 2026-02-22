@@ -1,8 +1,8 @@
-# 🌸 Lumina Task Manager
+# 🌸Focus & Flow Task Manager
 
 **Elegant productivity for the modern workflow.**
 
-Lumina is a highly interactive, single-page Task Manager application designed with a focus on aesthetics and user experience. Built without a build step, it demonstrates the power of modern Vue.js and Tailwind CSS in a lightweight, portable package.
+Focus & Flow is a highly interactive, single-page Task Manager application designed with a focus on aesthetics and user experience. Built without a build step, it demonstrates the power of modern Vue.js and Tailwind CSS in a lightweight, portable package.
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
